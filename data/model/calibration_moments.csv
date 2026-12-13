@@ -1,0 +1,11 @@
+moment,value,unit
+labor,0.300000002242,share of time
+capital_to_gdp,2.10000302409,ratio to annual GDP
+government_spending_to_gdp,19.9999847459,percent of GDP
+cash_to_gdp,8.00002239959,percent of annual GDP
+firm_leverage,26.9999308232,percent
+firm_default_rate,1.84997195905,percent per year
+bank_failure_rate,0.600000025726,percent per year
+deposit_spread,-40.0000254485,bp
+tbill_convenience_yield,-39.9999956464,bp
+stablecoins,283.014509897,$bn
